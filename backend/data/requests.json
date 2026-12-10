@@ -1,0 +1,22 @@
+[
+  {
+    "id": "4843ce51-abd8-4d4a-856c-fe0e5eb222f0",
+    "resourceId": "11334a57-2dba-4963-b898-4af5428cc930",
+    "resourceName": "Mathematics Textbook",
+    "borrowerId": "demo-owner-001",
+    "ownerId": "9a9d0eeb-01f1-4397-8338-91dbbf20e994",
+    "status": "Pending",
+    "requestedAt": "2026-12-10T05:43:03.829Z",
+    "updatedAt": "2026-12-10T05:43:03.829Z"
+  },
+  {
+    "id": "04d6afb2-b1d3-40fa-9fca-531cc1232455",
+    "resourceId": "demo-table-001",
+    "resourceName": "Study Table",
+    "borrowerId": "demo-member-001",
+    "ownerId": "demo-owner-001",
+    "status": "Approved",
+    "requestedAt": "2026-12-10T05:45:50.229Z",
+    "updatedAt": "2026-12-10T05:50:43.833Z"
+  }
+]

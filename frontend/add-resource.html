@@ -1,0 +1,198 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Character encoding -->
+    <meta charset="UTF-8">
+
+    <!-- Responsive layout -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Add Resource | Community Portal</title>
+
+    <!-- Main stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation bar -->
+    <header class="navbar">
+        <div class="container">
+
+            <h2>Community Portal</h2>
+
+            <nav>
+                <a href="dashboard.html">Dashboard</a>
+                <a href="resources.html">Resources</a>
+                <a href="requests.html">Requests</a>
+                <a href="report-problem.html">Report Problem</a>
+                <button type="button" id="logoutButton">Logout</button>
+            </nav>
+
+        </div>
+    </header>
+
+
+    <!-- Main form section -->
+    <main class="container">
+
+        <section class="auth-container">
+
+            <div class="auth-card">
+
+                <h1>Share a Resource</h1>
+
+                <p>
+                    Add a resource that may be useful to
+                    other members of your community.
+                </p>
+
+                <!-- Resource form -->
+                <form id="addResourceForm">
+
+                    <!-- Resource name -->
+                    <div class="form-group">
+                        <label for="name">Resource Name</label>
+
+                        <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            placeholder="Example: Mathematics Textbook"
+                            minlength="2"
+                            maxlength="100"
+                            required
+                        >
+                    </div>
+
+
+                    <!-- Resource description -->
+                    <div class="form-group">
+                        <label for="description">Description</label>
+
+                        <textarea
+                            id="description"
+                            name="description"
+                            placeholder="Describe the resource..."
+                            minlength="5"
+                            maxlength="1000"
+                            rows="4"
+                            required
+                        ></textarea>
+                    </div>
+
+
+                    <!-- Resource category -->
+                    <div class="form-group">
+                        <label for="category">Category</label>
+
+                        <select id="category" name="category" required>
+
+                            <option value="">Select a category</option>
+                            <option value="Books">Books</option>
+                            <option value="Electronics">Electronics</option>
+                            <option value="Furniture">Furniture</option>
+                            <option value="Clothing">Clothing</option>
+                            <option value="Food">Food</option>
+                            <option value="Medical">Medical</option>
+                            <option value="Sports">Sports</option>
+                            <option value="Other">Other</option>
+
+                        </select>
+                    </div>
+
+
+                    <!-- Resource location -->
+                    <div class="form-group">
+                        <label for="location">Location</label>
+
+                        <input
+                            type="text"
+                            id="location"
+                            name="location"
+                            placeholder="Enter the resource location"
+                            maxlength="200"
+                            required
+                        >
+                    </div>
+
+
+                    <!-- Availability -->
+                    <div class="form-group">
+                        <label for="availability">Availability</label>
+
+                        <select
+                            id="availability"
+                            name="availability"
+                            required
+                        >
+
+                            <option value="">Select availability</option>
+                            <option value="Available">Available</option>
+                            <option value="Limited">Limited</option>
+                            <option value="Unavailable">Unavailable</option>
+
+                        </select>
+                    </div>
+
+
+                    <!-- Contact information -->
+                    <div class="form-group">
+                        <label for="contact">Contact Information</label>
+
+                        <input
+                            type="text"
+                            id="contact"
+                            name="contact"
+                            placeholder="Enter your contact information"
+                            maxlength="100"
+                            required
+                        >
+                    </div>
+
+
+                    <!-- Message area -->
+                    <div id="resourceFormMessage" class="auth-message"></div>
+
+
+                    <!-- Submit button -->
+                    <button type="submit" id="addResourceButton">
+                        Add Resource
+                    </button>
+
+                </form>
+
+
+                <!-- Back to resources page -->
+                <p class="auth-link">
+                    <a href="resources.html">Back to Resources</a>
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+
+            <p>
+                &copy; 2026 Community Resource Management Portal.
+                All Rights Reserved.
+            </p>
+
+        </div>
+    </footer>
+
+
+    <!-- JavaScript files -->
+    <script src="js/auth.js"></script>
+    <script src="js/add-resource.js"></script>
+
+</body>
+</html>

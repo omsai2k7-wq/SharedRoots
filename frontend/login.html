@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login | Community Resource Portal</title>
+
+    <!-- Connect the main stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Login page container -->
+    <main class="auth-container">
+
+        <div class="auth-card">
+
+            <h1>Welcome Back!</h1>
+
+            <p>Log in to access your community resources and requests.</p>
+
+            <!-- Login form -->
+            <form id="loginForm">
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Enter your email address"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+
+                    <input
+                        type="password"
+                        id="password"
+                        name="password"
+                        placeholder="Enter your password"
+                        required
+                    >
+                </div>
+
+                <!-- Error and success messages -->
+                <div id="authMessage" class="auth-message"></div>
+
+                <button type="submit" id="loginButton">
+                    Login
+                </button>
+
+            </form>
+
+            <p class="auth-link">
+                Don't have an account?
+                <a href="register.html">Create an account</a>
+            </p>
+
+            <p class="auth-link">
+                <a href="index.html">Back to Home</a>
+            </p>
+
+        </div>
+
+    </main>
+
+    <!-- Login functionality -->
+    <script src="js/auth.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,29 @@
+[
+  {
+    "id": "9a9d0eeb-01f1-4397-8338-91dbbf20e994",
+    "name": "Omsai",
+    "email": "omsai2k7@gmail.com",
+    "phone": "+918459001638",
+    "address": "Pune MH",
+    "passwordHash": "$2b$12$0KWdhJVu8t1HHM.0dSxsseA1fId7kgM5dvM5tVqfob2AbJl7kpPNe",
+    "createdAt": "2026-12-10T04:40:07.647Z"
+  },
+  {
+    "id": "demo-owner-001",
+    "name": "Demo Owner",
+    "email": "owner@demo.com",
+    "phone": "9876543210",
+    "address": "Bengaluru",
+    "passwordHash": "$2b$12$ll4czYGvwkMqH8TveIXcdear3tslpdS7LcVHvw6UjNzfRle4kbxW.",
+    "createdAt": "2026-12-10T05:37:45.979Z"
+  },
+  {
+    "id": "demo-member-001",
+    "name": "Demo Member",
+    "email": "member@demo.com",
+    "phone": "9876543211",
+    "address": "Bengaluru",
+    "passwordHash": "$2b$12$ll4czYGvwkMqH8TveIXcdear3tslpdS7LcVHvw6UjNzfRle4kbxW.",
+    "createdAt": "2026-12-10T05:37:45.980Z"
+  }
+]

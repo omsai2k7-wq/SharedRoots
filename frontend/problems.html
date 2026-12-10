@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Community Problems</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="container">
+        <h2>Community Portal</h2>
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="resources.html">Resources</a>
+            <a href="requests.html">Requests</a>
+            <a href="report-problem.html">Report Problem</a>
+            <a href="my-reports.html">My Reports</a>
+            <button id="logoutButton">Logout</button>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+    <section class="card">
+        <h1>Community Problems</h1>
+        <p>View reported community problems and their status.</p>
+
+        <input type="text" id="problemSearch"
+            placeholder="Search problems...">
+
+        <div id="problemsList">Loading problems...</div>
+        <p id="problemsMessage"></p>
+    </section>
+</main>
+
+<script src="js/auth.js"></script>
+<script src="js/problems.js"></script>
+</body>
+</html>

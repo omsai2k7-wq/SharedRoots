@@ -1,0 +1,164 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Defines the character encoding. -->
+    <meta charset="UTF-8">
+
+    <!-- Makes the page responsive on mobile devices. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Text displayed in the browser tab. -->
+    <title>Create Account | Community Resource Portal</title>
+
+    <!-- Connects the common project stylesheet. -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Loads authentication JavaScript after HTML parsing. -->
+    <script src="js/auth.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Main registration page container. -->
+    <main class="auth-container">
+
+        <!-- Registration card. -->
+        <section class="auth-card">
+
+            <!-- Project heading. -->
+            <h1>Join Our Community</h1>
+
+            <!-- Short description. -->
+            <p>
+                Create your account to share resources,
+                request help and support your community.
+            </p>
+
+            <!-- Registration form. -->
+            <form id="registerForm">
+
+                <!-- Name field. -->
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+
+                    <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        placeholder="Enter your full name"
+                        minlength="2"
+                        maxlength="60"
+                        autocomplete="name"
+                        required
+                    >
+                </div>
+
+                <!-- Email field. -->
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Enter your email"
+                        autocomplete="email"
+                        required
+                    >
+                </div>
+
+                <!-- Phone number field. -->
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+
+                    <input
+                        type="tel"
+                        id="phone"
+                        name="phone"
+                        placeholder="Enter your phone number"
+                        autocomplete="tel"
+                        required
+                    >
+                </div>
+
+                <!-- Address field. -->
+                <div class="form-group">
+                    <label for="address">Address</label>
+
+                    <textarea
+                        id="address"
+                        name="address"
+                        placeholder="Enter your residential address"
+                        minlength="5"
+                        maxlength="200"
+                        autocomplete="street-address"
+                        required
+                    ></textarea>
+                </div>
+
+                <!-- Password field. -->
+                <div class="form-group">
+                    <label for="password">Password</label>
+
+                    <input
+                        type="password"
+                        id="password"
+                        name="password"
+                        placeholder="Create a password"
+                        minlength="8"
+                        maxlength="72"
+                        autocomplete="new-password"
+                        required
+                    >
+                </div>
+
+                <!-- Confirm password field. -->
+                <div class="form-group">
+                    <label for="confirmPassword">Confirm Password</label>
+
+                    <input
+                        type="password"
+                        id="confirmPassword"
+                        name="confirmPassword"
+                        placeholder="Re-enter your password"
+                        minlength="8"
+                        maxlength="72"
+                        autocomplete="new-password"
+                        required
+                    >
+                </div>
+
+                <!-- Displays validation and server messages. -->
+                <p
+                    id="authMessage"
+                    class="auth-message"
+                    role="status"
+                    aria-live="polite"
+                ></p>
+
+                <!-- Registration button. -->
+                <button type="submit" id="registerButton">
+                    Create Account
+                </button>
+
+            </form>
+
+            <!-- Link to the login page. -->
+            <p class="auth-link">
+                Already have an account?
+                <a href="login.html">Log in here</a>
+            </p>
+
+            <!-- Link back to the home page. -->
+            <p class="auth-link">
+                <a href="index.html">Back to Home</a>
+            </p>
+
+        </section>
+
+    </main>
+
+</body>
+</html>

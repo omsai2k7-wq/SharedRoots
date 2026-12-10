@@ -1,0 +1,140 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Character encoding -->
+    <meta charset="UTF-8">
+
+    <!-- Responsive layout for mobile devices -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Community Resources</title>
+
+    <!-- Connect the main stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation bar -->
+    <header class="navbar">
+        <div class="container">
+
+            <h2>Community Portal</h2>
+
+            <nav>
+                <a href="dashboard.html">Dashboard</a>
+                <a href="resources.html">Resources</a>
+                <a href="requests.html">Requests</a>
+                <a href="report-problem.html">Report Problem</a>
+                <a href="my-reports.html">My Reports</a>
+                <button type="button" id="logoutButton">Logout</button>
+            </nav>
+
+        </div>
+    </header>
+
+
+    <!-- Main resources section -->
+    <main class="container resources-page">
+
+        <h1>Community Resources</h1>
+
+        <p>
+            Explore resources shared by community members.
+            Find what you need and request it from its owner.
+        </p>
+
+
+        <!-- Search and filter section -->
+        <section class="card resource-search">
+
+            <h2>Find a Resource</h2>
+
+            <div class="form-group">
+                <label for="searchInput">Search by resource name</label>
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Enter a resource name..."
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="categoryFilter">Filter by category</label>
+
+                <select id="categoryFilter">
+
+                    <option value="">All Categories</option>
+                    <option value="Books">Books</option>
+                    <option value="Electronics">Electronics</option>
+                    <option value="Furniture">Furniture</option>
+                    <option value="Clothing">Clothing</option>
+                    <option value="Food">Food</option>
+                    <option value="Medical">Medical</option>
+                    <option value="Sports">Sports</option>
+                    <option value="Other">Other</option>
+
+                </select>
+            </div>
+
+            <button type="button" id="searchButton">
+                Search Resources
+            </button>
+
+            <button type="button" id="clearSearchButton">
+                Clear Search
+            </button>
+
+        </section>
+
+
+        <!-- Add resource button -->
+        <div class="resource-actions">
+            <a href="add-resource.html" class="btn">
+                + Add New Resource
+            </a>
+        </div>
+
+
+        <!-- Message area for errors and information -->
+        <div id="resourceMessage" class="auth-message"></div>
+
+
+        <!-- Resources will be displayed here by JavaScript -->
+        <section class="resource-list-section">
+
+            <h2>Available Community Resources</h2>
+
+            <div id="resourcesList" class="resources-grid">
+
+                <p>Loading resources...</p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+
+            <p>
+                &copy; 2026 Community Resource Management Portal.
+                All Rights Reserved.
+            </p>
+
+        </div>
+    </footer>
+
+
+    <!-- JavaScript files -->
+    <script src="js/auth.js"></script>
+    <script src="js/resources.js"></script>
+
+</body>
+</html>

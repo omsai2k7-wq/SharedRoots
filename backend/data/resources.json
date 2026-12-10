@@ -1,0 +1,68 @@
+[
+  {
+    "id": "11334a57-2dba-4963-b898-4af5428cc930",
+    "name": "Mathematics Textbook",
+    "description": "Class 10 Mathematics",
+    "category": "Books",
+    "location": "BLR",
+    "availability": "Available",
+    "contact": "info@example.com",
+    "ownerId": "9a9d0eeb-01f1-4397-8338-91dbbf20e994",
+    "createdAt": "2026-12-10T04:57:19.518Z"
+  },
+  {
+    "id": "demo-table-001",
+    "name": "Study Table",
+    "description": "Wooden study table in good condition.",
+    "category": "Furniture",
+    "location": "Bengaluru",
+    "availability": "Available",
+    "contact": "9876543210",
+    "ownerId": "demo-owner-001",
+    "createdAt": "2026-12-10T05:44:03.759Z"
+  },
+  {
+    "id": "demo-books-001",
+    "name": "Engineering Books",
+    "description": "Useful textbooks for engineering students.",
+    "category": "Books",
+    "location": "Pune",
+    "availability": "Available",
+    "contact": "9876543210",
+    "ownerId": "demo-owner-001",
+    "createdAt": "2026-12-10T05:44:03.760Z"
+  },
+  {
+    "id": "demo-laptop-001",
+    "name": "Laptop",
+    "description": "Laptop available for temporary community use.",
+    "category": "Electronics",
+    "location": "Bengaluru",
+    "availability": "Available",
+    "contact": "9876543210",
+    "ownerId": "demo-owner-001",
+    "createdAt": "2026-12-10T05:44:03.760Z"
+  },
+  {
+    "id": "demo-chair-001",
+    "name": "Office Chairs",
+    "description": "Two extra chairs available for sharing.",
+    "category": "Furniture",
+    "location": "Pune",
+    "availability": "Available",
+    "contact": "9876543210",
+    "ownerId": "demo-owner-001",
+    "createdAt": "2026-12-10T05:44:03.760Z"
+  },
+  {
+    "id": "demo-sports-001",
+    "name": "Cricket Kit",
+    "description": "Cricket bat and ball available.",
+    "category": "Sports",
+    "location": "Bengaluru",
+    "availability": "Available",
+    "contact": "9876543210",
+    "ownerId": "demo-owner-001",
+    "createdAt": "2026-12-10T05:44:03.760Z"
+  }
+]

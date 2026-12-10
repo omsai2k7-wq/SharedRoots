@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <!-- Makes the page responsive on mobile devices -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Manage Requests | Community Resource Portal</title>
+
+    <!-- Connects the common CSS stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation bar -->
+    <header class="navbar">
+        <div class="container">
+            <h2>Community Portal</h2>
+
+            <nav>
+                <a href="dashboard.html">Dashboard</a>
+                <a href="resources.html">Resources</a>
+                <a href="requests.html">Requests</a>
+                <a href="report-problem.html">Report Problem</a>
+                <a href="my-reports.html">My Reports</a>
+
+                <!-- auth.js handles logout -->
+                <button id="logoutButton" type="button">
+                    Logout
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main page content -->
+    <main class="container">
+
+        <section class="page-heading">
+            <h1>Requests Management</h1>
+
+            <p>
+                View the resources you have requested and manage
+                requests received from other community members.
+            </p>
+        </section>
+
+        <!-- Displays success and error messages -->
+        <div id="requestMessage" class="auth-message"></div>
+
+        <!-- Requests sent by the logged-in member -->
+        <section class="card">
+            <h2>My Sent Requests</h2>
+
+            <p>
+                These are the resources you have requested from others.
+            </p>
+
+            <div id="sentRequestsList">
+                <p>Loading your sent requests...</p>
+            </div>
+        </section>
+
+        <!-- Requests received by the logged-in member -->
+        <section class="card">
+            <h2>Requests Received</h2>
+
+            <p>
+                These are requests from members who want your resources.
+            </p>
+
+            <div id="receivedRequestsList">
+                <p>Loading received requests...</p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <p>
+            &copy; 2026 Community Resource Management Portal.
+            All rights reserved.
+        </p>
+    </footer>
+
+    <!-- Common authentication and logout functionality -->
+    <script src="js/auth.js"></script>
+
+    <!-- Requests page functionality -->
+    <script src="js/requests.js"></script>
+
+</body>
+</html>

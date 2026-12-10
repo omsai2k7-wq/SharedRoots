@@ -1,0 +1,242 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <!-- Responsive design for mobile and desktop -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Report a Problem | Community Portal</title>
+
+    <!-- Main stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- ======================================
+         NAVIGATION BAR
+    ======================================= -->
+
+    <header class="navbar">
+
+        <div class="container">
+
+            <h2>Community Portal</h2>
+
+            <nav>
+                <a href="dashboard.html">Dashboard</a>
+                <a href="resources.html">Resources</a>
+                <a href="requests.html">Requests</a>
+                <a href="report-problem.html">Report Problem</a>
+                <a href="problems.html">All Problems</a>
+                <a href="my-reports.html">My Reports</a>
+
+                <button type="button" id="logoutButton">
+                    Logout
+                </button>
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <!-- ======================================
+         MAIN CONTENT
+    ======================================= -->
+
+    <main class="container">
+
+        <section class="card">
+
+            <h1>Report a Community Problem</h1>
+
+            <p>
+                Help improve your community by reporting problems
+                that need attention.
+            </p>
+
+
+            <!-- ==================================
+                 PROBLEM REPORT FORM
+            =================================== -->
+
+            <form id="problemForm">
+
+                <!-- Problem title -->
+                <div class="form-group">
+
+                    <label for="title">
+                        Problem Title
+                    </label>
+
+                    <input
+                        type="text"
+                        id="title"
+                        name="title"
+                        placeholder="Example: Water leakage near main road"
+                        maxlength="100"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- Problem description -->
+                <div class="form-group">
+
+                    <label for="description">
+                        Problem Description
+                    </label>
+
+                    <textarea
+                        id="description"
+                        name="description"
+                        rows="5"
+                        maxlength="2000"
+                        placeholder="Describe the problem in detail..."
+                        required
+                    ></textarea>
+
+                </div>
+
+
+                <!-- Problem category -->
+                <div class="form-group">
+
+                    <label for="category">
+                        Problem Category
+                    </label>
+
+                    <select
+                        id="category"
+                        name="category"
+                        required
+                    >
+
+                        <option value="">
+                            Select a category
+                        </option>
+
+                        <option value="Water Supply">
+                            Water Supply
+                        </option>
+
+                        <option value="Electricity">
+                            Electricity
+                        </option>
+
+                        <option value="Roads">
+                            Roads
+                        </option>
+
+                        <option value="Sanitation">
+                            Sanitation
+                        </option>
+
+                        <option value="Public Property">
+                            Public Property
+                        </option>
+
+                        <option value="Safety">
+                            Safety
+                        </option>
+
+                        <option value="Other">
+                            Other
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- Problem location -->
+                <div class="form-group">
+
+                    <label for="location">
+                        Problem Location
+                    </label>
+
+                    <input
+                        type="text"
+                        id="location"
+                        name="location"
+                        maxlength="200"
+                        placeholder="Enter the location of the problem"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- Optional image attachment -->
+                <div class="form-group">
+
+                    <label for="problemImage">
+                        Attach Problem Image (Optional)
+                    </label>
+
+                    <input
+                        type="file"
+                        id="problemImage"
+                        name="problemImage"
+                        accept="image/jpeg,image/png,image/webp"
+                    >
+
+                    <small>
+                        Image attachment will be connected in a later step.
+                    </small>
+
+                </div>
+
+
+                <!-- Submit button -->
+                <button
+                    type="submit"
+                    id="submitProblemButton"
+                >
+                    Submit Problem Report
+                </button>
+
+            </form>
+
+
+            <!-- Displays success and error messages -->
+            <div
+                id="problemMessage"
+                class="auth-message"
+                aria-live="polite"
+            ></div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ======================================
+         FOOTER
+    ======================================= -->
+
+    <footer class="site-footer">
+
+        <p>
+            &copy; 2026 Community Resource Management Portal.
+            All rights reserved.
+        </p>
+
+    </footer>
+
+
+    <!-- Authentication and logout functionality -->
+    <script src="js/auth.js"></script>
+
+    <!-- Problem reporting functionality -->
+    <script src="js/report-problem.js"></script>
+
+</body>
+
+</html>

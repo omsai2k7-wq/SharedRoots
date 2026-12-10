@@ -1,0 +1,213 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Defines character encoding. -->
+    <meta charset="UTF-8">
+
+    <!-- Makes the dashboard responsive on mobile devices. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Browser tab title. -->
+    <title>Dashboard | Community Resource Portal</title>
+
+    <!-- Connects the common CSS file. -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Connects dashboard-specific JavaScript. -->
+    <script src="js/dashboard.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Navigation bar at the top of the dashboard. -->
+    <header class="navbar">
+
+        <!-- Project name. -->
+        <h2>Community Portal</h2>
+
+        <!-- Navigation links. -->
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="resources.html">Resources</a>
+            <a href="requests.html">Requests</a>
+            <a href="report-problem.html">Report Problem</a>
+
+            <!-- Logout button. -->
+            <button type="button" id="logoutButton">
+                Logout
+            </button>
+        </nav>
+
+    </header>
+
+
+    <!-- Main dashboard content. -->
+    <main class="container">
+
+        <!-- Welcome section. -->
+        <section class="card">
+
+            <h1 id="welcomeMessage">
+                Welcome to Your Dashboard!
+            </h1>
+
+            <p>
+                Manage community resources, request assistance
+                and help make your community better.
+            </p>
+
+        </section>
+
+
+        <!-- Dashboard statistics section. -->
+        <section>
+
+            <h2>Community Overview</h2>
+
+            <div class="dashboard-grid">
+
+                <!-- Available resources card. -->
+                <article class="dashboard-stat-card">
+
+                    <h3>Available Resources</h3>
+
+                    <p class="stat-number" id="totalResources">
+                        --
+                    </p>
+
+                    <a href="resources.html">
+                        Browse Resources
+                    </a>
+
+                </article>
+
+
+                <!-- Total requests card. -->
+                <article class="dashboard-stat-card">
+
+                    <h3>Total Requests</h3>
+
+                    <p class="stat-number" id="totalRequests">
+                        --
+                    </p>
+
+                    <a href="requests.html">
+                        View Requests
+                    </a>
+
+                </article>
+
+
+                <!-- Pending requests card. -->
+                <article class="dashboard-stat-card">
+
+                    <h3>Pending Requests</h3>
+
+                    <p class="stat-number" id="pendingRequests">
+                        --
+                    </p>
+
+                    <a href="requests.html">
+                        Check Pending Requests
+                    </a>
+
+                </article>
+
+
+                <!-- Reported problems card. -->
+                <article class="dashboard-stat-card">
+
+                    <h3>Community Problems</h3>
+
+                    <p class="stat-number" id="totalProblems">
+                        --
+                    </p>
+
+                    <a href="problems.html">
+                        View Problems
+                    </a>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- Quick navigation section. -->
+        <section class="card">
+
+            <h2>Quick Actions</h2>
+
+            <div class="quick-actions">
+
+                <a class="action-link" href="resources.html">
+                    Browse Community Resources
+                </a>
+
+                <a class="action-link" href="add-resource.html">
+                    Add a Resource
+                </a>
+
+                <a class="action-link" href="requests.html">
+                    Manage Requests
+                </a>
+
+                <a class="action-link" href="report-problem.html">
+                    Report a Community Problem
+                </a>
+
+                <a class="action-link" href="my-reports.html">
+                    View My Reports
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- Recent activity section. -->
+        <section class="card">
+
+            <h2>Recent Activities</h2>
+
+            <div id="recentActivities">
+
+                <p>
+                    Your recent community activities
+                    will appear here.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- Dashboard status messages. -->
+        <p
+            id="dashboardMessage"
+            class="auth-message"
+            role="status"
+            aria-live="polite"
+        ></p>
+
+    </main>
+
+
+    <!-- Footer section. -->
+    <footer class="site-footer">
+
+        <p>
+            Community Resource Management Portal
+        </p>
+
+        <p>
+            Connecting people and sharing resources.
+        </p>
+
+    </footer>
+
+</body>
+</html>
